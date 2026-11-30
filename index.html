@@ -4,9 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ruokapäiväkirja</title>
-    <!-- Bootstrap styles -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -15,6 +14,9 @@
     </header>
 
     <main>
+        <!-- jQuery-ilmoituspalkki (piilotettu oletuksena) -->
+        <div id="statusMessage" class="alert alert-success" role="alert" style="display: none;"></div>
+
         <section class="form-section">
             <h2>Kirjaa ruoka-aines</h2>
             <form id="foodForm" novalidate>
@@ -66,12 +68,38 @@
             </form>
         </section>
 
+        <!-- jQueryllä päivitettävä visuaalinen makroyhteenveto -->
+        <section class="summary-section my-4 p-3 bg-white rounded shadow-sm">
+            <h2>Viikon yhteenveto &amp; makrojakauma</h2>
+            <p id="weeklyCaloriesText" class="mb-2 fw-bold">Yhteensä: 0 kcal</p>
+            <div class="progress" style="height: 24px;">
+                <div id="proteinBar" class="progress-bar bg-primary" style="width: 0%;">P: 0%</div>
+                <div id="carbsBar" class="progress-bar bg-success" style="width: 0%;">HH: 0%</div>
+                <div id="fatsBar" class="progress-bar bg-warning text-dark" style="width: 0%;">R: 0%</div>
+            </div>
+        </section>
+
         <!-- Suodatus ja listaus -->
         <section class="log-display">
-            <h2>Syötetyt ruoat viikonpäivittäin</h2>
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+                <h2 class="mb-0">Syötetyt ruoat viikonpäivittäin</h2>
+                <div>
+                    <label for="filterDay" class="me-1">Näytä päivä:</label>
+                    <select id="filterDay" class="form-select d-inline-block w-auto">
+                        <option value="ALL">Kaikki päivät</option>
+                        <option value="Maanantai">Maanantai</option>
+                        <option value="Tiistai">Tiistai</option>
+                        <option value="Keskiviikko">Keskiviikko</option>
+                        <option value="Torstai">Torstai</option>
+                        <option value="Perjantai">Perjantai</option>
+                        <option value="Lauantai">Lauantai</option>
+                        <option value="Sunnuntai">Sunnuntai</option>
+                    </select>
+                </div>
+            </div>
             
             <div id="daysContainer">
-                <!-- JavaScript luo tänne viikonpäiväkohtaiset taulukot -->
+                <!-- jQuery luo tänne viikonpäiväkohtaiset taulukot -->
             </div>
 
             <div class="actions">
@@ -80,9 +108,8 @@
         </section>
     </main>
 
-<!-- Bootstrapin JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-
-    <script src="js/script.js" defer></script>
+    <!-- ulkoinen JS-kirjasto: jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
