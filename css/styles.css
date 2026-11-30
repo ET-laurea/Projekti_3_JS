@@ -1,0 +1,81 @@
+input.invalid {
+    border: 2px solid red;
+    background-color: #fdf0ef;
+    outline: none;
+}
+
+.error-message {
+    color: red;
+    font-size: 0.8em;
+    margin-top: 4px
+}
+      
+/* Lomakekenttien väli */
+.form-group {
+    margin-bottom: 8px;
+}
+
+/* Ravintoarvokenttien väli */
+.form-row {
+    gap: 10px;
+}
+
+/* Pieni sisämarginaali syöttölaatikoihin */
+.form-group input,
+.form-group select {
+    padding: 6px 8px;
+}
+
+/* Keskitys muutos */
+
+/* 1. Koko sovelluksen pääsäiliön keskittäminen ruudulle */
+
+h1, h2, h3 {
+    text-align: center; /* Keskittää otsikot */
+}
+
+body {
+    max-width: 900px;
+    margin: 0 auto;       /* automaattiset sivumarginaalit keskittävät osion */
+    padding: 20px;
+    text-align: center; 
+}
+
+/* 2. Lomakkeiden ja päivävalikon keskitys */
+.form-section, .day-card {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
+
+/* 3. Lomakkeen ryhmät ja napit(Lisää ateria ja tyhjennä viikko) */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;  /* keskittää input-kentät ja labelit */
+}
+
+/* Keskittää painikkeet ja alemman toimintorivin */
+.actions, #foodForm button[type="submit"] {
+    display: flex;
+    justify-content: center;
+    margin: 15px auto;
+}
+
+/* 4. Taulukon keskittäminen päiväkortin sisällä */
+table {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+table {
+    width: 100%;
+    max-width: 700px;
+    margin: 15px auto 30px auto; /* Tilaa taulukon ylä- ja alapuolelle */
+    border-collapse: collapse;  /* Pitää reunat siisteinä */
+}
+
+th, td {
+    padding: 10px, 16px;
+    text-align: center; /* Keskittää taulukon solujen sisällön */
+}
