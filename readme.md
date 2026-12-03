@@ -13,7 +13,9 @@ Uudet JQuery sovelluksen toiminnot: Viikon yhteenveto ja makrojakauma taulukko.
 <img width="1152" height="512" alt="image" src="https://github.com/user-attachments/assets/8821592c-6bb2-45eb-8654-eea00a64a4fc" />
 
 ## Oma Arviointi
+Päätimme ottaa projektin pohjaksi ensimmäisen projektin eli Food Log. Tarkoitus on muuttaa ensimmäisen projektin JavaScript toimimaan ulkoisella kirjastolla JQuerylla. Kloonasin ensimmäisen projektin repositorion uudeksi projektiksi, jonka jälkeen aloimme tutkimaan miten saamme JQueryn toimimaan. Projektin aikana meillä tuli kiire ja muokkasimme melkein ainoastaan JavaScriptiä.
 
+Muokkasimme koodia yhdellä tietokoneella eli Maxin haarassa, sillä se tuntui selkeimmältä ratkaisulta. Suunnittelimme muutokset yhdessä. JQueryn käyttämisessä oli haasteita ja sparrasimme muutoksia tekoälyllä. Halutut muutokset ja elementit toimivat kuitenkin viimeistellyssä versiossa hyvin.
 
 
 ## Lähteet
